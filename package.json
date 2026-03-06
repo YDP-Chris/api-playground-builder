@@ -1,0 +1,39 @@
+{
+  "name": "api-playground-builder",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Instantly create shareable API testing playgrounds from OpenAPI specs",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "js-yaml": "^4.1.0",
+    "lucide-react": "^0.263.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.15",
+    "@types/react-dom": "^18.2.7",
+    "@types/js-yaml": "^4.0.8",
+    "@vitejs/plugin-react": "^4.0.3",
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.27",
+    "tailwindcss": "^3.3.3",
+    "typescript": "^5.0.2",
+    "vite": "^4.4.5"
+  },
+  "keywords": [
+    "api",
+    "openapi",
+    "swagger",
+    "playground",
+    "testing",
+    "documentation"
+  ],
+  "author": "Foundry AI",
+  "license": "MIT"
+}
